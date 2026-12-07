@@ -172,6 +172,24 @@ h1,h2,h3,h4,h5,h6{font-family:'Playfair Display',serif;color:var(--dark-text);fo
 .location-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:start}
 .map-container{border-radius:16px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.08);height:100%;min-height:450px}
 .map-container iframe{width:100%;height:100%;min-height:450px;border:none}
+.map-container{position:relative}
+.map-click-overlay{position:absolute;top:0;left:0;right:0;height:calc(100% - 44px);z-index:2;display:block}
+.reviews-section{background:var(--cream)}
+.reviews-panel{max-width:900px;margin:0 auto;text-align:center;padding:48px 32px;background:#fff;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.06)}
+.reviews-stars{color:var(--primary-dark);font-size:1.35rem;font-weight:600;margin:12px 0}
+.reviews-panel p{max-width:650px;margin:0 auto 24px;color:var(--body-text)}
+.reviews-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+.guest-review-list{list-style:disc;text-align:left;max-width:760px;margin:24px auto 28px;padding-left:24px}
+.guest-review-item{padding:8px 0 8px 8px;color:var(--body-text)}
+.guest-review-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:8px;color:var(--primary-dark)}
+.guest-review-rating{color:#e0a526;letter-spacing:2px;font-size:1.1rem;white-space:nowrap}
+.guest-review-title{font-size:1.2rem;margin:8px 0 12px;color:var(--primary-dark)}
+.guest-review-item p{margin:0 0 14px;max-width:none;text-align:left}
+.guest-review-details{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0;color:var(--primary-dark)}
+.guest-review-highlights{font-size:.95rem}
+.more-reviews-text{margin:20px auto 18px!important}
+@media(max-width:768px){.reviews-panel{padding:32px 20px}}
 .location-info h3{font-size:1.5rem;margin-bottom:20px;color:var(--primary-dark)}
 .location-address{display:flex;gap:14px;margin-bottom:30px;padding:20px;background:var(--cream);border-radius:12px}
 .location-address i{color:var(--accent-gold);font-size:1.2rem;margin-top:4px}
@@ -567,8 +585,9 @@ body.lang-hi .hi{display:inline}
 </div>
 <div class="location-grid">
 <div class="map-container" data-aos="fade-right">
-<iframe src="https://www.google.com/maps?q=https%3A%2F%2Fmaps.app.goo.gl%2FNQog3JpCbEmqK29F7%3Fg_st%3Dac&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-<a href="https://maps.app.goo.gl/NQog3JpCbEmqK29F7?g_st=ac" target="_blank" rel="noopener" style="display:block;text-align:center;padding:10px;background:var(--cream);color:var(--teal);text-decoration:none;font-weight:600;">Open location in Google Maps</a>
+<iframe src="https://www.google.com/maps?q=https%3A%2F%2Fmaps.app.goo.gl%2FSoagDut8xnNpn4MJ9%3Fg_st%3Dac&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Eagles Crest Homestay Kufri location"></iframe>
+<a class="map-click-overlay" href="https://maps.app.goo.gl/SoagDut8xnNpn4MJ9?g_st=ac" target="_blank" rel="noopener" aria-label="Open Eagles Crest Homestay Kufri in Google Maps"></a>
+<a href="https://maps.app.goo.gl/SoagDut8xnNpn4MJ9?g_st=ac" target="_blank" rel="noopener" style="position:relative;z-index:3;display:block;text-align:center;padding:10px;background:var(--cream);color:var(--teal);text-decoration:none;font-weight:600;">Open location in Google Maps</a>
 </div>
 <div class="location-info" data-aos="fade-left">
 <h3>Getting Here</h3>
@@ -719,6 +738,34 @@ body.lang-hi .hi{display:inline}
 <i class="fas fa-info-circle"></i>
 <strong>Cancellation Policy:</strong> Please contact us directly via phone or WhatsApp to discuss cancellation terms. We understand plans change and will do our best to accommodate you.
 </div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section reviews-section" id="reviews">
+<div class="container">
+<div class="section-header" data-aos="fade-up">
+<span class="section-label">Guest Experiences</span>
+<h2 class="section-title">Guest Reviews</h2>
+<p class="section-subtitle tagline">Kind words from guests who have stayed with us</p>
+</div>
+<div class="reviews-panel" data-aos="fade-up">
+<div class="reviews-stars" aria-label="Google Reviews"><i class="fab fa-google"></i> Google Reviews</div>
+<ul class="guest-review-list">
+<li class="guest-review-item">
+<div class="guest-review-heading"><strong>Anurag Singh</strong><span class="guest-review-rating" aria-label="5 out of 5 stars">★★★★★</span></div>
+<h3 class="guest-review-title">A Hidden Gem in Kufri!</h3>
+<p>Eagles Crest Homestay is the perfect getaway amidst the beauty of nature. The rooms are comfortable, the views are breathtaking, and the food is absolutely delicious, with a lovely homemade touch.</p>
+<p>A peaceful escape from the hustle and bustle of city life, right in the lap of nature. A must-visit at least once for anyone seeking relaxation, fresh mountain air, and genuine warmth. Highly recommended! 💗🌿</p>
+<p>We were a group of 4 friends 🧡</p>
+<div class="guest-review-details"><span><strong>Rooms:</strong> 5</span><span><strong>Service:</strong> 5</span><span><strong>Location:</strong> 5</span></div>
+<p class="guest-review-highlights"><strong>Hotel highlights:</strong> Luxury, Great view, Quiet and Great value</p>
+</li>
+</ul>
+<p class="more-reviews-text">For more guest reviews, click the link below.</p>
+<div class="reviews-actions">
+<a href="https://share.google/NlEsxsYZlMOckNgwL" target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-google"></i> More Google Reviews</a>
 </div>
 </div>
 </div>
