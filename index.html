@@ -9,16 +9,23 @@
 <meta name="author" content="Eagles Crest Homestay">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://eaglescrestkufri.com/">
-<meta property="og:title" content="Eagles Crest Homestay Kufri | Luxury Mountain Retreat">
-<meta property="og:description" content="Where the Mountains Whisper Peace. A family-run luxury homestay with panoramic Himalayan views in Kufri, Himachal Pradesh.">
+<meta property="og:site_name" content="Eagles Crest Homestay">
+<meta property="og:title" content="Eagles Crest Homestay, Kufri">
+<meta property="og:description" content="A 4-room homestay in Kufri, near Shimla, with Himalayan views, home-cooked meals and bonfire evenings. Book a room, a family suite or the whole cottage.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://eaglescrestkufri.com">
-<meta property="og:image" content="./images/Main%20Page%20Photo-900x600.jpg">
+<meta property="og:url" content="https://eaglescrestkufri.com/">
+<meta property="og:image" content="https://eaglescrestkufri.com/images/og-eagles-crest-night.jpg">
+<meta property="og:image:secure_url" content="https://eaglescrestkufri.com/images/og-eagles-crest-night.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eagles Crest Homestay in Kufri at dusk, lit up, with the hills behind">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Eagles Crest Homestay Kufri">
-<meta name="twitter:description" content="Luxury mountain retreat in Kufri, Himachal Pradesh. Panoramic views, fresh homemade food and snacks & warm hospitality.">
-<meta name="twitter:image" content="./images/Main%20Page%20Photo-900x600.jpg">
+<meta name="twitter:title" content="Eagles Crest Homestay, Kufri">
+<meta name="twitter:description" content="A 4-room homestay in Kufri, near Shimla, with Himalayan views, home-cooked meals and bonfire evenings. Book a room, a family suite or the whole cottage.">
+<meta name="twitter:image" content="https://eaglescrestkufri.com/images/og-eagles-crest-night.jpg">
+<meta name="twitter:image:alt" content="Eagles Crest Homestay in Kufri at dusk, lit up, with the hills behind">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
@@ -56,7 +63,8 @@ h1,h2,h3,h4,h5,h6{font-family:'Playfair Display',serif;color:var(--dark-text);fo
 .hamburger.active span:nth-child(2){opacity:0}
 .hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);background:var(--dark-text)}
 /* ===== HERO: title on top, video in the middle (full area, aspect ratio intact), buttons underneath ===== */
-.hero{position:relative;height:100vh;height:100svh;min-height:560px;display:flex;flex-direction:column;justify-content:space-between;padding-top:92px;overflow:hidden;background:#172b23 url('./images/Main%20Page%20Photo-900x600.jpg') center/cover no-repeat}
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;display:flex;flex-direction:column;justify-content:space-between;padding-top:92px;overflow:hidden;background:#14223a url('./images/hero-night-desktop.jpg') center/cover no-repeat}
+@media(max-width:768px) and (orientation:portrait){.hero{background-image:url('./images/hero-night-mobile.jpg')}}
 .hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,25,20,.55) 0%,rgba(10,25,20,.12) 35%,rgba(10,25,20,.12) 62%,rgba(10,25,20,.6) 100%);pointer-events:none}
 /* TEXT: sits at the top, outside the video area */
 .hero-content{position:relative;z-index:3;flex:0 0 auto;text-align:center;color:#fff;padding:4px 24px 14px;width:100%;max-width:900px;margin:0 auto}
@@ -306,7 +314,7 @@ body.lang-hi .hi{display:inline}
 </nav>
 
 <section class="hero" id="home">
-<video class="hero-video" autoplay muted loop playsinline preload="auto" poster="./images/Main%20Page%20Photo-900x600.jpg"><source src="./videos/Home%20page%20video.mp4" type="video/mp4"></video>
+<video class="hero-video" autoplay muted loop playsinline preload="auto"><source src="./videos/Home%20page%20video.mp4" type="video/mp4"></video>
 <div class="hero-overlay"></div>
 
 <!-- TEXT over the full-screen video, at the top -->
