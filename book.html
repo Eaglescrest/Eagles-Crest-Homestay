@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book your stay | Eagles Crest Homestay Kufri</title>
+<meta name="description" content="Check live availability and prices at Eagles Crest Homestay, Kufri: Deluxe Room, Family Suite or the Full Cottage for up to 12 adults. Pay 50% to confirm.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="./images/Website%20Logo-900x881.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://tewmrvleqtzcdtkojepk.supabase.co" crossorigin>
+<link rel="stylesheet" href="booking/booking.css">
+</head>
+<body class="bkpage">
+
+<header class="bkhead">
+  <a href="index.html" class="bkhead__logo"><img src="./images/Website%20Logo-900x881.jpg" alt="" width="44" height="43"><span><b>Eagles Crest</b><small>Homestay Kufri</small></span></a>
+  <nav class="bkhead__nav"><a href="index.html#rooms">Rooms</a><a href="index.html#gallery">Gallery</a><a href="index.html#location">Location</a><a class="bkhead__wa" href="https://wa.me/917718890660?text=Hello%2C%20I%20have%20a%20question%20about%20booking%20Eagles%20Crest." target="_blank" rel="noopener">WhatsApp us</a></nav>
+</header>
+
+<main class="bkwrap" data-book>
+  <h1 class="bk__title">Book your stay</h1>
+  <p class="bk__intro">Live prices and availability. Pay 50% now to confirm, and the rest at check-in.</p>
+
+  <ol class="bk__steps" data-steps>
+    <li class="is-current" aria-current="step"><span>1</span>Dates and guests</li>
+    <li><span>2</span>Choose your stay</li>
+    <li><span>3</span>Your details</li>
+    <li><span>4</span>Pay</li>
+  </ol>
+
+  <form class="bk" novalidate>
+    <div class="bk__main">
+
+      <section class="bk__step" id="dates">
+        <h2>Dates and guests</h2>
+        <div data-picker></div>
+        <p class="bk__hint" data-hint aria-live="polite" hidden></p>
+      </section>
+
+      <section class="bk__step" id="stay">
+        <h2>Choose your stay</h2>
+        <div class="bk__opts" data-options role="radiogroup" aria-label="Ways to stay"></div>
+        <div class="bk__off" data-off hidden></div>
+
+        <div class="bk__watch" data-watch hidden>
+          <p><b>Tell me if these dates open up.</b> We will email you once if a cancellation frees them. Nothing is held.</p>
+          <div class="bk__row">
+            <div class="bk__field"><label for="w_name">Your name</label><input id="w_name" name="w_name" autocomplete="name"></div>
+            <div class="bk__field"><label for="w_email">Email</label><input id="w_email" name="w_email" type="email" autocomplete="email"></div>
+          </div>
+          <button type="button" class="bk__btn bk__btn--line" data-watch-go>Email me if they open up</button>
+          <p class="bk__msg" data-watch-msg hidden></p>
+        </div>
+      </section>
+
+      <section class="bk__step" id="details">
+        <h2>Your details</h2>
+        <div class="bk__pref" data-pref hidden>
+          <p class="bk__label">Which family suite would you like?</p>
+          <p class="bk__small">Both suites have the same price. We will do our best to give you the one you choose.</p>
+          <div class="bk__picks" data-pref-list></div>
+        </div>
+        <div class="bk__field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><span class="bk__err"></span></div>
+        <div class="bk__field">
+          <label for="phone">Mobile number</label>
+          <div class="bk__phone">
+            <select name="cc" aria-label="Country code"><option value="+91" selected>+91</option><option value="+971">+971</option><option value="+1">+1</option><option value="+44">+44</option><option value="+61">+61</option><option value="+65">+65</option><option value="+977">+977</option></select>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required>
+          </div>
+          <span class="bk__err"></span>
+        </div>
+        <div class="bk__field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><span class="bk__err"></span></div>
+        <div class="bk__field"><label for="note">Anything we should know? <small>(optional)</small></label><textarea id="note" name="note" rows="3" maxlength="300" placeholder="Arrival time, food preferences, a celebration"></textarea></div>
+        <div class="bk__hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></div>
+
+        <p class="bk__error" data-error role="alert" hidden></p>
+        <button type="submit" class="bk__btn bk__submit"><span>Reserve and pay</span></button>
+        <p class="bk__small">We hold your rooms for 30 minutes while you pay by UPI or bank transfer. Nothing is charged on this page.</p>
+        <p class="bk__small" data-consent>We use your details to look after your booking. We do not sell them or pass them on.</p>
+
+        <div class="bk__quote" data-quote-box hidden>
+          <button type="button" class="bk__link" data-quote>Email me this price</button>
+          <span class="bk__small">Not ready to pay? We email you the price with a link to book it.</span>
+          <p class="bk__msg" data-quote-msg hidden></p>
+        </div>
+      </section>
+    </div>
+
+    <aside class="bk__side" aria-label="Your stay">
+      <div class="bk__card" data-side></div>
+      <p class="bk__help">Questions? <a href="https://wa.me/917718890660" target="_blank" rel="noopener">WhatsApp</a> or call <a href="tel:+917718890660">+91 77188 90660</a>.</p>
+    </aside>
+  </form>
+</main>
+
+<div class="mbar" data-mbar>
+  <p data-mbar-text></p>
+  <button type="button" class="bk__btn">Dates</button>
+</div>
+
+<footer class="bkfoot">
+  <p>Eagles Crest Homestay, Village Harog, Bhalku Road, Kufri, Shimla, Himachal Pradesh 171012</p>
+  <p>Check-in from 1:00 PM. Check-out by 11:00 AM.</p>
+</footer>
+
+<script src="booking/config.js"></script>
+<script src="booking/core.js"></script>
+<script src="booking/book.js"></script>
+</body>
+</html>

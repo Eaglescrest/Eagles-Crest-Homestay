@@ -23,6 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="booking/booking.css">
 <style>
 :root{--primary-dark:#1a3a2f;--primary-light:#2d5a4a;--accent-gold:#c9a96e;--accent-light-gold:#e8d5a3;--cream:#f5f0e8;--warm-white:#faf8f5;--dark-text:#1c1c1c;--body-text:#3d3d3d;--teal:#0d7377;--teal-light:#14919b}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -281,7 +282,7 @@ body.lang-hi .hi{display:inline}
 <li><a href="#amenities" class="nav-link">Amenities</a></li>
 <li><a href="#gallery" class="nav-link">Gallery</a></li>
 <li><a href="#location" class="nav-link">Location</a></li>
-<li><a href="#contact" class="nav-link nav-cta">Book Now</a></li>
+<li><a href="book.html" class="nav-link nav-cta">Book Now</a></li>
 </ul>
 <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
 </div>
@@ -300,10 +301,16 @@ body.lang-hi .hi{display:inline}
 
 <!-- BUTTONS at the bottom of the home page -->
 <div class="hero-bottom">
-<a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Now</a>
+<a href="book.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Now</a>
 <a href="https://wa.me/918544743848" target="_blank" rel="noopener" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Contact Us</a>
 </div>
 </section>
+
+<!-- BOOKING BAR: dates and guests, opens the Book page (booking/core.js) -->
+<div class="ec-bar-wrap">
+<form class="ec-bar" action="book.html" method="get" data-home-bar></form>
+<p class="ec-bar-note">Live prices. Book direct and pay 50% to confirm.</p>
+</div>
 
 <section class="section about-section" id="about">
 <div class="container">
@@ -342,6 +349,7 @@ body.lang-hi .hi{display:inline}
 <h2 class="section-title">Our Rooms</h2>
 <p class="section-subtitle tagline">Comfort crafted for every kind of traveler</p>
 </div>
+<p class="room-cottage" style="max-width:760px;margin:-10px auto 40px;text-align:center;background:var(--cream);border-radius:12px;padding:14px 20px">Coming as a group? Book the <b>Full Cottage</b>: all 4 rooms for up to 12 adults, ₹25,000 a night, only on our website. <a href="book.html?stay=FULL-COTTAGE" style="color:var(--primary-dark);font-weight:600">Check dates</a></p>
 
 <!-- Room 1: Ground Floor Family Suite -->
 <div class="room-card" data-aos="fade-up">
@@ -376,10 +384,10 @@ body.lang-hi .hi{display:inline}
 <div class="room-feature"><i class="fas fa-mountain"></i> Valley Views</div>
 </div>
 <div class="room-price-block">
-<div class="room-price">Rates on request</div>
+<div class="room-price">₹9,500 <span>a night</span><span class="room-live">Up to 4 adults, 5 with an extra mattress (₹1,250 a night)</span></div>
 <div class="room-guests"><i class="fas fa-users"></i> Up to 4 Adults</div>
 </div>
-<a href="https://wa.me/918544743848?text=Hi! I am interested in booking the Ground Floor Family Suite at Eagles Crest Homestay." target="_blank" class="btn btn-primary" style="width:fit-content"><i class="fab fa-whatsapp"></i> Book on WhatsApp</a>
+<a href="book.html?stay=FAMILY-SUITE&pref=scenic" class="btn btn-primary btn-book" style="width:fit-content"><i class="fas fa-calendar-check"></i> Check dates and book</a><a href="https://wa.me/918544743848?text=Hi! I am interested in booking the Ground Floor Family Suite at Eagles Crest Homestay." target="_blank" rel="noopener" class="room-wa">or ask on WhatsApp</a>
 </div>
 </div>
 
@@ -417,10 +425,10 @@ body.lang-hi .hi{display:inline}
 <div class="room-feature"><i class="fas fa-door-open"></i> 2 Large Balconies</div>
 </div>
 <div class="room-price-block">
-<div class="room-price">Rates on request</div>
+<div class="room-price">₹9,500 <span>a night</span><span class="room-live">Up to 4 adults, 5 with an extra mattress (₹1,250 a night)</span></div>
 <div class="room-guests"><i class="fas fa-users"></i> Up to 4-5 Adults</div>
 </div>
-<a href="https://wa.me/918544743848?text=Hi! I am interested in booking the First Floor Family Suite at Eagles Crest Homestay." target="_blank" class="btn btn-primary" style="width:fit-content"><i class="fab fa-whatsapp"></i> Book on WhatsApp</a>
+<a href="book.html?stay=FAMILY-SUITE&pref=airy" class="btn btn-primary btn-book" style="width:fit-content"><i class="fas fa-calendar-check"></i> Check dates and book</a><a href="https://wa.me/918544743848?text=Hi! I am interested in booking the First Floor Family Suite at Eagles Crest Homestay." target="_blank" rel="noopener" class="room-wa">or ask on WhatsApp</a>
 </div>
 </div>
 
@@ -440,7 +448,7 @@ body.lang-hi .hi{display:inline}
 </div>
 <div class="room-info">
 <span class="room-badge badge-cozy">Cozy & Compact</span>
-<h3 class="room-name">Single Room — Ground Floor</h3>
+<h3 class="room-name">Deluxe Room</h3>
 <p class="room-desc">Perfect for couples or solo travelers seeking intimacy and comfort. This charming room features a king size bed with mountain views, modern amenities, and the same warm hospitality that defines Eagles Crest — all at an unbeatable value.</p>
 <div class="room-features">
 <div class="room-feature"><i class="fas fa-bed"></i> 1 King Size Bed</div>
@@ -451,10 +459,10 @@ body.lang-hi .hi{display:inline}
 
 </div>
 <div class="room-price-block">
-<div class="room-price">Rates on request</div>
+<div class="room-price">₹4,000 <span>a night</span><span class="room-live">2 adults</span></div>
 <div class="room-guests"><i class="fas fa-users"></i> Up to 2 Adults</div>
 </div>
-<a href="https://wa.me/918544743848?text=Hi! I am interested in booking the Single Room at Eagles Crest Homestay." target="_blank" class="btn btn-primary" style="width:fit-content"><i class="fab fa-whatsapp"></i> Book on WhatsApp</a>
+<a href="book.html?stay=DELUXE" class="btn btn-primary btn-book" style="width:fit-content"><i class="fas fa-calendar-check"></i> Check dates and book</a><a href="https://wa.me/918544743848?text=Hi! I am interested in booking the Single Room at Eagles Crest Homestay." target="_blank" rel="noopener" class="room-wa">or ask on WhatsApp</a>
 </div>
 </div>
 </div>
@@ -787,7 +795,7 @@ body.lang-hi .hi{display:inline}
 <li><a href="#rooms">Our Rooms</a></li>
 <li><a href="#amenities">Amenities</a></li>
 <li><a href="#gallery">Gallery</a></li>
-<li><a href="#contact">Book Now</a></li>
+<li><a href="book.html">Book Now</a></li>
 </ul>
 </div>
 <div class="footer-col">
@@ -821,6 +829,11 @@ body.lang-hi .hi{display:inline}
 
 <button type="button" id="soundToggle" class="sound-toggle" aria-label="Play nature sound" aria-pressed="false"><i class="fas fa-volume-xmark" aria-hidden="true"></i><span class="sound-hint" id="soundHint" hidden>Tap anywhere for nature sounds</span></button>
 
+<script src="booking/config.js"></script>
+<script src="booking/core.js"></script>
+<script>
+(function(){var f=document.querySelector('[data-home-bar]');if(f&&window.ECBook){ECBook.Picker(f,{go:'Check availability',form:f});}})();
+</script>
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
 AOS.init({duration:800,once:true,offset:100});
