@@ -26,7 +26,7 @@
 
   <ol class="bk__steps" data-steps>
     <li class="is-current" aria-current="step"><span>1</span>Dates and guests</li>
-    <li><span>2</span>Choose your stay</li>
+    <li><span>2</span>Rooms</li>
     <li><span>3</span>Your details</li>
     <li><span>4</span>Pay</li>
   </ol>
@@ -41,9 +41,10 @@
       </section>
 
       <section class="bk__step" id="stay">
-        <h2>Choose your stay</h2>
-        <div class="bk__opts" data-options role="radiogroup" aria-label="Ways to stay"></div>
-        <div class="bk__off" data-off hidden></div>
+        <h2>Choose your rooms</h2>
+        <p class="bk__fit" data-fit aria-live="polite" hidden></p>
+        <div class="bk__rooms" data-rooms></div>
+        <div class="bk__next" data-next hidden><button type="button" class="bk__btn bk__btn--block">Continue</button></div>
 
         <div class="bk__watch" data-watch hidden>
           <p><b>Tell me if these dates open up.</b> We will email you once if a cancellation frees them. Nothing is held.</p>
@@ -58,11 +59,6 @@
 
       <section class="bk__step" id="details">
         <h2>Your details</h2>
-        <div class="bk__pref" data-pref hidden>
-          <p class="bk__label">Which family suite would you like?</p>
-          <p class="bk__small">Both suites have the same price. We will do our best to give you the one you choose.</p>
-          <div class="bk__picks" data-pref-list></div>
-        </div>
         <div class="bk__field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><span class="bk__err"></span></div>
         <div class="bk__field">
           <label for="phone">Mobile number</label>

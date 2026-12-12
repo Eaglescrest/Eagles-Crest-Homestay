@@ -106,7 +106,7 @@
   /* ---------------- the summary card ---------------- */
   function drawSide() {
     const first = lines()[0];
-    const pic = (first && ROOM(code(first)).img) || 'images/booking/cottage.jpg';
+    const pic = (first && ((ROOM(code(first)).photos || [])[0] || [])[0]) || 'images/booking/cottage-1.jpg';
     const paid = +O.paid || 0;
     const claimed = +O.claimed || 0;
     const rest = Math.max(0, due() - (claimed > 0 ? claimed : paid > 0 ? 0 : payNow()));
